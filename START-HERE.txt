@@ -1,0 +1,17 @@
+IceBar 2.0 Beta 1 for Windows 11 x64
+
+Extract this folder and open IceBar.exe as your normal user. No installation
+or administrator access is required. The first run requests Clear.
+
+This unsigned Beta loads a native XAML diagnostics client inside Explorer.
+A failure could interrupt the Windows shell. Tested on build 26300.10251.
+Keep Windows security settings enabled. Avoid using multiple taskbar tools.
+
+X hides the window. Click the notification icon or reopen IceBar.exe.
+Choose Normal for the Windows appearance. Exit restores the taskbar and
+closes IceBar. See RECOVERY.md for reset commands and removal.
+
+Launch at Windows startup is optional and off by default. Put IceBar in
+its permanent location before enabling it.
+
+Copyright (c) 2026 IceBar contributors. See LICENSE and THIRD-PARTY-NOTICES.txt.

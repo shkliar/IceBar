@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" role="img"><title>IceBar</title>
+<defs><linearGradient id="ice" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#e3fdff"/><stop offset="1" stop-color="#5bbcff"/></linearGradient></defs>
+<path fill="url(#ice)" d="M4 44 28 7 36 19 20 44ZM26 44 43 19 60 44Z"/>
+<path fill="#4b90ef" d="M43 19 60 44 43 39Z"/>
+<path d="M9 54H55" stroke="#409fea" stroke-width="6" stroke-linecap="round"/>
+</svg>
